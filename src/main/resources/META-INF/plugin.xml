@@ -1,18 +1,18 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>com.github.g4l4.plugins.cep</id>
-    <name><![CDATA[Compiler Explorer Extension]]></name>
+    <id>com.github.teinnsei.compiler_explorer</id>
+    <name><![CDATA[Compiler Explorer Button]]></name>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description>
         <![CDATA[
-<h1>Compiler Explorer Extension</h1>
+<h1>Compiler Explorer Button</h1>
 
 <br/>
 
 <p>
-    Plugin allow open a file in Compiler Explorer (godbolt.org) from EditorPopupMenu (right-click in editor) or using
+    Plugin allow to open a file in Compiler Explorer (godbolt.org) from EditorPopupMenu (right-click in editor) or using
     `ctrl meta shift C` / `ctrl meta shift E` hotkeys
 </p>
 

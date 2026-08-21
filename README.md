@@ -1,6 +1,6 @@
-# Compiler Explorer Extension
+# Compiler Explorer Button
 
-[![Version](https://img.shields.io/jetbrains/plugin/v/com.github.g4l9.cep)](https://plugins.jetbrains.com/plugin/33026-compiler-explorer-extension)
+[![Version](https://img.shields.io/jetbrains/plugin/v/com.github.g4l9.cep)](https://plugins.jetbrains.com/plugin/18924-compiler-explorer-button)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/com.github.g4l9.cep)](https://plugins.jetbrains.com/plugin/33026-compiler-explorer-extension)
 [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/g4l9/compiler-explorer-plugin.svg)](https://github.com/g4l9/compiler-explorer-plugin/issues)
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/g4l9/compiler-explorer-plugin.svg)](https://github.com/g4l9/compiler-explorer-plugin/issues)
@@ -8,7 +8,7 @@
 
 ## Usage
 
-Plugin allow open a file in Compiler Explorer (godbolt.org) from EditorPopupMenu (right-click in editor) or using `ctrl meta shift C` / `ctrl meta shift E` hotkeys
+Plugin allow to open a file in Compiler Explorer (godbolt.org) from EditorPopupMenu (right-click in editor) or using `ctrl meta shift C` / `ctrl meta shift E` hotkeys
 
 ![example_cpp_dialog.png](docs/img/example_cpp_dialog.png)
 ![example_cpp_explorer.png](docs/img/example_cpp_explorer.png)
