@@ -14,3 +14,32 @@ Plugin allow open a file in Compiler Explorer (godbolt.org) from EditorPopupMenu
 ![example_cpp_explorer.png](docs/img/example_cpp_explorer.png)
 ![example_java_dialog.png](docs/img/example_java_dialog.png)
 ![example_java_explorer.png](docs/img/example_java_explorer.png)
+
+
+## Build
+
+### Build zip plugin
+
+```bash
+./gradlew buildPlugin
+```
+
+Windows
+
+```bash
+.\gradlew.bat buildPlugin
+```
+
+### Run plugin in debug mode
+
+Linux/MacOS
+
+```bash
+./gradlew runIde --debug-jvm
+```
+
+Windows
+
+```bash
+.\gradlew.bat runIde --debug-jvm
+```
