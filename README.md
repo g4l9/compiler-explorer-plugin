@@ -1,7 +1,7 @@
 # Compiler Explorer Button
 
-[![Version](https://img.shields.io/jetbrains/plugin/v/com.github.g4l9.cep)](https://plugins.jetbrains.com/plugin/18924-compiler-explorer-button)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/com.github.g4l9.cep)](https://plugins.jetbrains.com/plugin/33026-compiler-explorer-extension)
+[![Version](https://img.shields.io/jetbrains/plugin/v/com.github.teinnsei.compiler_explorer](https://plugins.jetbrains.com/plugin/18924-compiler-explorer-button)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/com.github.teinnsei.compiler_explorer)](https://plugins.jetbrains.com/plugin/18924-compiler-explorer-button)
 [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/g4l9/compiler-explorer-plugin.svg)](https://github.com/g4l9/compiler-explorer-plugin/issues)
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/g4l9/compiler-explorer-plugin.svg)](https://github.com/g4l9/compiler-explorer-plugin/issues)
 [![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/g4l9/compiler-explorer-plugin)
