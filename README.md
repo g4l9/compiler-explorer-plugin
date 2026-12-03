@@ -1,3 +1,5 @@
+> ⚠️ Archived: This project is no longer actively maintained. No further updates, bug fixes, or support will be provided.
+
 # Compiler Explorer Button
 
 [![Version](https://img.shields.io/jetbrains/plugin/v/com.github.teinnsei.compiler_explorer)](https://plugins.jetbrains.com/plugin/18924-compiler-explorer-button)
